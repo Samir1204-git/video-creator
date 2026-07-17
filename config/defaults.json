@@ -1,0 +1,52 @@
+{
+  "extraction": {
+    "fps": 1,
+    "keyframe_method": "iframe",
+    "frame_format": "jpg",
+    "frame_quality": 3
+  },
+  "scene_detection": {
+    "threshold": 0.35,
+    "min_scene_length_sec": 1.5
+  },
+  "motion": {
+    "sample_stride": 2,
+    "flow_pyr_scale": 0.5,
+    "flow_levels": 3
+  },
+  "gemini": {
+    "key_path": "~/.vret/gemini.key",
+    "model": "gemini-2.0-flash",
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/models",
+    "rate_limit_per_min": 15,
+    "daily_limit": 1500,
+    "cache_dir": "output/cache/gemini",
+    "timeout_sec": 60,
+    "max_retries": 3
+  },
+  "analysis": {
+    "granularity": "per_scene",
+    "sample_strategy": "representative_keyframe",
+    "budget_usd": 1.0,
+    "gemini_flash_free": true
+  },
+  "audio": {
+    "sample_rate": 22050,
+    "chunk_duration_sec": 30
+  },
+  "color_grading": {
+    "palette_size": 8,
+    "sample_frames": 12
+  },
+  "output_dirs": {
+    "metadata": "output/metadata",
+    "frames": "output/frames",
+    "keyframes": "output/keyframes",
+    "analysis": "output/analysis",
+    "storyboard": "output/storyboard",
+    "prompts": "output/prompts",
+    "reports": "output/reports",
+    "logs": "output/logs",
+    "cache": "output/cache/gemini"
+  }
+}

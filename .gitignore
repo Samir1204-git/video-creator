@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Local outputs
+output/
+input/*.mp4
+input/*.mov
+input/*.mkv
+input/*.webm
+
+# API keys — never commit
+*.key
+.vret/
+
+# OS
+.DS_Store
+Thumbs.db

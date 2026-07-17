@@ -1,0 +1,7 @@
+# Termux-friendly minimal set (heavy libs commented; install via pkg where possible)
+numpy>=1.21
+Pillow>=9.0
+requests>=2.28
+opencv-python-headless>=4.5
+# scikit-learn — optional; VRET falls back to cv2.kmeans if missing
+# librosa — optional; VRET falls back to ffmpeg astats if missing
